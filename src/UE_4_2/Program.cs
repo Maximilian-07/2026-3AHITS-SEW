@@ -1,4 +1,4 @@
-namespace UE_4_1;
+namespace UE_4_2;
 
 class Program
 {
